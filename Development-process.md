@@ -69,7 +69,7 @@ Lets now further assume that the latest changes to master require some changes t
 ```
 echo "Kermit is here" >> some-file.txt
 git commit --amend -a -m "[resolves #XX] Makes tee instead of coffee"
-git push --force origin
+git push --force origin ghiXX
 ```
 
 Your forced push should be reflected on your PR.

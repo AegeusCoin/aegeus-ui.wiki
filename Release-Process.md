@@ -3,8 +3,7 @@
 1. Close the milestone
 2. Replace all instances of release version in the following:
 
-https://github.com/AegeusCoin/aegeus-ui/blob/master/docker/build/docker-build-aegeus-jaxrs.md
-https://github.com/AegeusCoin/aegeus-ui/blob/master/docker/build/docker-build-aegeus-webui.md
-
+[jaxrs]( [jaxrs](https://github.com/AegeusCoin/aegeus-ui/blob/master/docker/build/docker-build-aegeus-jaxrs.md) )
+[webui]( [webui](https://github.com/AegeusCoin/aegeus-ui/blob/master/docker/build/docker-build-aegeus-webui.md) )
 
 3. Verify the documentation CID is correct

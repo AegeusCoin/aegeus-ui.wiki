@@ -1,5 +1,10 @@
 ## Release Process
 
 1. Close the milestone
-2. Replace all instances of export NVERSION=1.0.0.Beta1-SNAPSHOT with export NVERSION=1.0.0.Beta1 except for in pom.xml files
+2. Replace all instances of release version in the following:
+
+https://github.com/AegeusCoin/aegeus-ui/blob/master/docker/build/docker-build-aegeus-jaxrs.md
+https://github.com/AegeusCoin/aegeus-ui/blob/master/docker/build/docker-build-aegeus-webui.md
+
+
 3. Verify the documentation CID is correct

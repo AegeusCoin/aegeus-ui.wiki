@@ -9,3 +9,4 @@
 7. Checkout the release tag `git checkout 1.0.0.Beta1` 
 8. Build the jaxrs + webui docker images
 9. Push the tagged/latest jaxrs + webui images
+10. Draft a [new release](https://github.com/AegeusCoin/aegeus-ui/releases) in GitHub 

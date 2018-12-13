@@ -13,3 +13,4 @@
 11. Add release notes to the GitHub release
 12. Publish the GitHub release
 13. Announce the release
+14. Go and have a celebration

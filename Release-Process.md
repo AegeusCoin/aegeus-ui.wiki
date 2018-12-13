@@ -6,3 +6,4 @@
 4. Write the [change log](https://github.com/AegeusCoin/aegeus-ui/blob/master/docs/Changelog.md) & [release notes](https://github.com/AegeusCoin/aegeus-ui/blob/master/docs/ReleaseNotes.md)
 5. Prepare the release `mvn release:prepare`
 6. Cleanup the release `mvn release:clean` 
+7. Checkout the release tag `git checkout 1.0.0.Beta1` 

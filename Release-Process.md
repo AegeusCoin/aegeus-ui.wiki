@@ -10,4 +10,5 @@
 8. Build the jaxrs + webui docker images
 9. Push the tagged/latest jaxrs + webui images
 10. Draft a [new release](https://github.com/AegeusCoin/aegeus-ui/releases) in GitHub
-11. Add release notes to the GitHub release 
+11. Add release notes to the GitHub release
+12. Publish the GitHub release

@@ -7,4 +7,5 @@
 5. Prepare the release `mvn release:prepare`
 6. Cleanup the release `mvn release:clean` 
 7. Checkout the release tag `git checkout 1.0.0.Beta1` 
-8. Build the jaxrs + webui docker images 
+8. Build the jaxrs + webui docker images
+9. Push the tagged/latest jaxrs + webui images
